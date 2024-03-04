@@ -85,11 +85,11 @@ Merge the changes of another her branch to the current branch
 ### 16. Delete a Branches: 
 To delete a local branch: 
 
-git branch --delete <branchname>
+`git branch --delete <branchname>`
 
 To delete a remote branch:
 
-git push origin --delete <branchname>
+`git push origin --delete <branchname>`
 
 ## Section 2: Create a Pull Request and Merge
 
