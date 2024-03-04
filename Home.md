@@ -1,4 +1,4 @@
-# slc-open-hms wiki!
+# slc-open-hms!
 
 
 ## Introduction
