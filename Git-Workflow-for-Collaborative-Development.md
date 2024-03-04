@@ -90,3 +90,20 @@ git branch --delete <branchname>
 To delete a remote branch:
 
 git push origin --delete <branchname>
+
+## Section 2: Create a Pull Request and Merge
+
+### 1. Create a Pull Request:
+
+* Visit the GitHub repository:  
+
+* Create a pull request from your feature branch (e.g., feature-ui-framework) to the main branch.
+
+* Compare the changes between the two branches.
+
+* Click on "Create Pull Request."
+
+### 2. Review and Merge Changes: 
+Once the pull request is submitted, the project leads will review your changes. If approved, the changes will be merged into the main branch.
+
+By following this guide, you'll be able to contribute effectively to the hotel management system project using Git's feature branch workflow.
