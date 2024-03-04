@@ -1,0 +1,92 @@
+## Section 1: Clone, Create, and Push Changes
+
+### 1. Clone the Repository: 
+To begin, clone the hotel management system repository to your local machine using the following command:
+
+`git clone https://github.com/Software-Lifecycle-Consultants/slc-open-hms.git`
+
+### 2. Navigate to Project Folder: 
+Move into the project directory using the cd command:
+
+`cd hotel-management-system`
+
+### 3. Create a Feature Branch: 
+Create a new feature branch using a meaningful name (e.g., feature-navigation-bar):
+
+`git branch feature-navigation-bar`
+
+### 4. Move to Feature Branch:
+Move to your newly created feature branch:
+
+`git checkout feature-ui-framework`
+
+### 5. Check Current Branch:
+Verify the branch you're on using:
+
+`git branch`
+
+### 6. Make Changes:
+Make necessary changes by adding and editing files. 
+
+### 7. Check Changes Status: 
+Check the status of your changes using:
+
+`git status`
+
+### 8. Stage Changes: 
+Add the changes you want to commit: Use . to add all changes.  Use filename to add changes of a specific file.
+
+`git add .`
+
+`git add <filename>`
+
+### 9. Restore Changes :
+Restore necessary changes you do not want to commit. Use . to restore all changes.  Use filename to restore changes of a specific file.
+
+`git restore .`
+
+`git restore <filename>`
+
+### 10. Commit Changes: 
+Commit your changes with a descriptive comment.
+
+`git commit -m "Comment about the commit"`
+
+_Meaningful commit messages are essential in collaborative Git development, offering clarity, documentation, and communication among team members. They are mandatory to ensure codebase integrity, enforce best practices, and enhance accountability for changes made._
+
+### 11. Push to Feature Branch:
+To push your changes, first add the remote repository using:
+
+`git remote add origin https://github.com/Software-Lifecycle-Consultants//slc-open-hms.git`
+
+Then, push your changes to the feature branch:
+
+`git push -u origin feature-ui-framework`
+
+### 12. Fetch All New Branches and Changes:
+Fetch all the newly created branches and changes from the remote repository:
+
+`git fetch --all`
+
+### 13. View All Branches:
+View a list of all branches : 
+
+`git git branch -a`
+
+### 14. Switch between Branches:** Switch between branches with unstaged changes:
+
+`git switch <branchname>`
+
+### 15. Merge two Branches:
+Merge the changes of another her branch to the current branch
+
+`git merge <branchname>`
+
+### 16. Delete a Branches: 
+To delete a local branch: 
+
+git branch --delete <branchname>
+
+To delete a remote branch:
+
+git push origin --delete <branchname>
