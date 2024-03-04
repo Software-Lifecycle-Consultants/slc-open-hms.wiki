@@ -107,3 +107,15 @@ git push origin --delete <branchname>
 Once the pull request is submitted, the project leads will review your changes. If approved, the changes will be merged into the main branch.
 
 By following this guide, you'll be able to contribute effectively to the hotel management system project using Git's feature branch workflow.
+
+## Related articles
+
+1. [An Introduction to Version Control](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control): Learn the fundamental concepts of version control and how Git fits into modern software development.  
+
+2. [About version control and Git](https://docs.github.com/en/get-started/using-git/about-git): Learn about the version control system, Git, and how it works with GitHub.  
+
+3. [Git Merge vs. Rebase: Choosing the Right Strategy](https://www.atlassian.com/git/tutorials/merging-vs-rebasing): Understand the differences between merging and rebasing in Git and when to use each approach.  
+
+4. [Mastering Git Branching Models](https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy): Explore various Git branching strategies like Gitflow and GitHub Flow for efficient team collaboration. 
+
+By referring to these related articles, you can further deepen your understanding of Git and related development practices.
