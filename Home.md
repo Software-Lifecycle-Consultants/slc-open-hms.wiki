@@ -1,4 +1,4 @@
-# slc-open-hms!
+# slc-open-hms
 
 
 ## Introduction
