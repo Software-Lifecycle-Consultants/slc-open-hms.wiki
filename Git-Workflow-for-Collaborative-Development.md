@@ -93,7 +93,53 @@ To delete a remote branch:
 
 ## Section 2: Create a Pull Request and Merge
 
-### 1. Create a Pull Request:
+### 1. Merge Changes from `dev` Branch into Your Working Branch:
+
+* Before creating a PR to the dev/feature branch, follow these steps to merge changes from the dev branch into your working branch:
+
+   1. **Checkout the `dev` Branch:**
+      First, switch to the `dev` branch to ensure you have the latest changes from the main development branch:
+
+      ```bash
+      git checkout dev
+      ```
+
+   2. **Pull the Latest Changes from `dev`:**
+      Next, pull the latest changes from the remote `dev` branch to ensure your local `dev` branch is up to date:
+
+      ```bash
+      git pull origin dev
+      ```
+
+   3. **Checkout to Your Working Branch:**
+      After updating the `dev` branch, switch back to your working branch where you want to merge the changes:
+
+      ```bash
+      git checkout your-working-branch
+      ```
+
+   4. **Merge `dev` into Your Working Branch:**
+      Finally, merge the changes from the `dev` branch into your working branch using the `git merge` command:
+
+      ```bash
+      git merge dev
+      ```
+
+      This command will merge the changes from the `dev` branch into your current branch (`your-working-branch`). If there are any conflicts, you will need to resolve them before completing the merge.
+
+   5. **Resolve Conflicts (if any):**
+      If there are any merge conflicts, Git will notify you, and you'll need to resolve them manually. Open the conflicting files in your text editor, resolve the conflicts, and then stage the changes using `git add`. After resolving all conflicts, you can complete the merge by running `git merge --continue`.
+
+   6. **Push Changes to Remote Repository:**
+      Once the merge is complete and all conflicts are resolved, you can push the changes to the remote repository:
+
+      ```bash
+      git push origin your-working-branch
+      ```
+
+      This command will push the merged changes from your working branch to the remote repository.
+
+### 2. Create a Pull Request:
 
 * Visit the GitHub repository:  
 
@@ -103,8 +149,9 @@ To delete a remote branch:
 
 * Click on "Create Pull Request."
 
-### 2. Review and Merge Changes: 
+### 3. Review and Merge Changes: 
 Once the pull request is submitted, the project leads will review your changes. If approved, the changes will be merged into the main branch.
+
 
 By following this guide, you'll be able to contribute effectively to the hotel management system project using Git's feature branch workflow.
 
