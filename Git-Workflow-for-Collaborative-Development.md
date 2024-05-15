@@ -91,6 +91,11 @@ To delete a remote branch:
 
 `git push origin --delete <branchname>`
 
+### 17. Check Branch Existence : 
+To retrieve a list of branches
+
+`git ls-remote --heads origin`
+
 ## Section 2: Create a Pull Request and Merge
 
 ### 1. Merge Changes from `dev` Branch into Your Working Branch:
