@@ -97,7 +97,7 @@ To retrieve a list of branches
 `git ls-remote --heads origin`
 
 ### 18. Rename Files : 
-git mv old-file-name.ts new-file-name.ts
+`git mv old-file-name.ts new-file-name.ts`
 
 ## Section 2: Create a Pull Request and Merge
 
